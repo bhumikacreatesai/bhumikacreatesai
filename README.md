@@ -10,7 +10,7 @@ Digital marketing learner from Delhi. I use AI tools to create social media cont
 ## Projects
 | Project | What it is |
 |---|---|
-| [flower-particles](https://github.com/BhumikaChhabra/flower-particles) | Flower photos turned into glowing-dot art. Dots fly in and build the bouquet. Built with AI-written code. |
+| [flower-particles](https://github.com/bhumikacreatesai/flower-particles) | Flower photos turned into glowing-dot art. Dots fly in and build the bouquet. Built with AI-written code. |
 | CafeYaar | A Delhi cafes project: website plus Instagram. Link coming soon. |
 
 ## Looking for
