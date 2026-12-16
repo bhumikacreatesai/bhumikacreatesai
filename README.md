@@ -1,0 +1,20 @@
+# Hi, I'm Bhumika 👋
+
+Digital marketing learner from Delhi. I use AI tools to create social media content and build small creative projects.
+
+## What I'm learning and doing
+- Social media marketing and content creation (my main interest)
+- SEO and ads basics, through my Digital Marketing with AI course at Hansraj College, Delhi
+- AI tools and **vibe coding**: I describe what I want in plain English and AI writes the code
+
+## Projects
+| Project | What it is |
+|---|---|
+| [flower-particles](https://github.com/BhumikaChhabra/flower-particles) | Flower photos turned into glowing-dot art. Dots fly in and build the bouquet. Built with AI-written code. |
+| CafeYaar | A Delhi cafes project: website plus Instagram. Link coming soon. |
+
+## Looking for
+Internships and small freelance projects in digital marketing and social media.
+
+## Contact
+Links to Instagram and LinkedIn coming soon.
