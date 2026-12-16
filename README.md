@@ -10,6 +10,7 @@ Digital marketing learner from Delhi. I use AI tools to create social media cont
 ## Projects
 | Project | What it is |
 |---|---|
+| [flower-shop](https://github.com/bhumikacreatesai/flower-shop) · [live site](https://bhumikacreatesai.github.io/flower-shop/) | **New.** A scroll-story website for a flower shop: people walk in, each bouquet zooms into the spotlight with its own petals flying, and Add to cart works. Every flower is made of moving dots. Demo project. |
 | [flower-particles](https://github.com/bhumikacreatesai/flower-particles) | Flower photos turned into glowing-dot art. Dots fly in and build the bouquet. Built with AI-written code. |
 
 ## Looking for
