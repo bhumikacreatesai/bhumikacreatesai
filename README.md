@@ -16,5 +16,6 @@ Digital marketing learner from Delhi. I use AI tools to create social media cont
 ## Looking for
 Internships and small freelance projects in digital marketing and social media.
 
-## Contact
-Links to Instagram and LinkedIn coming soon.
+## Find me
+- Instagram: [@bhumikacreates.ai](https://www.instagram.com/bhumikacreates.ai/)
+- LinkedIn: coming soon
