@@ -18,4 +18,4 @@ Internships and small freelance projects in digital marketing and social media.
 
 ## Find me
 - Instagram: [@bhumikacreates.ai](https://www.instagram.com/bhumikacreates.ai/)
-- LinkedIn: coming soon
+- LinkedIn: [Bhumika Chhabra](https://www.linkedin.com/in/bhumika-chhabra-079905354/)
